@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: MoreForAll
+## Notes: Sidecar for OneForAll: window scale/alpha and Info bar Professions tooltip. Does not edit OneForAll.
+## Author: Micheal
+## Version: 1.0.0
+## SavedVariables: MoreForAllDB
+## RequiredDeps: OneForAll
+## Category: Utility
+## AllowLoadGameType: camelot, mainline
+## X-Compatible-With: forever
+
+Core.lua
+Window.lua
+Tooltip.lua
+Options.lua
